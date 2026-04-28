@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto+Mono&display=swap');
+
+body {
+    background: radial-gradient(circle, #1b2735 0%, #090a0f 100%);
+    color: #e0e0e0;
+    font-family: 'Roboto Mono', monospace; /* Terminal style font */
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-attachment: fixed;
+}
+
+h1 {
+    color: #00f2ff; 
+    font-family: 'Orbitron', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow: 0 0 10px rgba(0, 242, 255, 0.7);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#user-weight, #planets {
+    background-color: rgba(255, 255, 255, 0.05); /* Semi-transparent */
+    color: #00f2ff;
+    padding: 12px;
+    border-radius: 2px; /* Sharper corners for a tech look */
+    border: 1px solid #00f2ff;
+    width: 240px;
+    margin: 10px 0;
+    font-family: 'Roboto Mono', monospace;
+    outline: none;
+    transition: box-shadow 0.3s ease;
+}
+
+#user-weight:focus, #planets:focus {
+    box-shadow: 0 0 15px rgba(0, 242, 255, 0.5);
+}
+
+#calculate-button {
+    background-color: transparent;
+    color: #adcf16; /* Keeping your green but as an accent */
+    border: 2px solid #adcf16;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 2px;
+    padding: 12px 30px;
+    margin: 20px 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#calculate-button:hover {
+    background-color: #adcf16;
+    color: #090a0f;
+    box-shadow: 0 0 20px rgba(173, 207, 22, 0.6);
+}
+
+#output {
+    text-align: center;
+    font-size: 1.4em;
+    font-family: 'Orbitron', sans-serif;
+    color: #ff0055; /* Mars Red/Pink for the result */
+    margin-top: 20px;
+    min-height: 1.5em; 
+    width: 100%;
+    text-shadow: 0 0 8px rgba(255, 0, 85, 0.5);
+}
+
+#planets option {
+    background-color: #090a0f;
+    color: #00f2ff;
+}
+
+.planet-highlight {
+    color: #00f2ff; /* Cyan/Neon blue */
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.weight-highlight {
+    color: #00f2ff; /* Hot pink/Red */
+    font-weight: 800;
+    text-shadow: 0 0 5px rgba(255, 0, 85, 0.5);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
